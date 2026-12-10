@@ -1,0 +1,3705 @@
+fileFormatVersion: 2
+guid: cb133840be8d87847820e9eddd9378a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7651617235530356186
+    second: traffic light_0
+  - first:
+      213: 1300045188430458720
+    second: traffic light_1
+  - first:
+      213: 7735063319535381243
+    second: traffic light_2
+  - first:
+      213: -6705542434219875588
+    second: traffic light_3
+  - first:
+      213: -1023881446964225484
+    second: traffic light_4
+  - first:
+      213: -5308539154055050125
+    second: traffic light_5
+  - first:
+      213: 4775378150780847223
+    second: traffic light_6
+  - first:
+      213: -6104635947445250855
+    second: traffic light_7
+  - first:
+      213: -8703740214569889130
+    second: traffic light_8
+  - first:
+      213: 5779170120760738157
+    second: traffic light_9
+  - first:
+      213: -3961387591028072043
+    second: traffic light_10
+  - first:
+      213: -8956742335316606672
+    second: traffic light_11
+  - first:
+      213: 995435100621514196
+    second: traffic light_12
+  - first:
+      213: -136079161087673801
+    second: traffic light_13
+  - first:
+      213: -522228300149788845
+    second: traffic light_14
+  - first:
+      213: 7699653476551908902
+    second: traffic light_15
+  - first:
+      213: -7474521422209766593
+    second: traffic light_16
+  - first:
+      213: -3302814215755221883
+    second: traffic light_17
+  - first:
+      213: -6428446445407563467
+    second: traffic light_18
+  - first:
+      213: 6152115913383004912
+    second: traffic light_19
+  - first:
+      213: 991985787006495955
+    second: traffic light_20
+  - first:
+      213: -6462125838718539145
+    second: traffic light_21
+  - first:
+      213: -2551836927865050301
+    second: traffic light_22
+  - first:
+      213: -6925471555926441628
+    second: traffic light_23
+  - first:
+      213: -3423036990707787265
+    second: traffic light_24
+  - first:
+      213: 2403111298261448540
+    second: traffic light_25
+  - first:
+      213: -6347020652886607976
+    second: traffic light_26
+  - first:
+      213: -4661752436418301136
+    second: traffic light_27
+  - first:
+      213: -6136300626026420618
+    second: traffic light_28
+  - first:
+      213: -3736157046064928136
+    second: traffic light_29
+  - first:
+      213: -1820285606803043068
+    second: traffic light_30
+  - first:
+      213: -7820509411160697929
+    second: traffic light_31
+  - first:
+      213: 2120406437638144220
+    second: traffic light_32
+  - first:
+      213: -6626338583038818099
+    second: traffic light_33
+  - first:
+      213: 4348856716224019294
+    second: traffic light_34
+  - first:
+      213: -5930836515482773291
+    second: traffic light_35
+  - first:
+      213: 8283824697559500746
+    second: traffic light_36
+  - first:
+      213: 5474147616732408161
+    second: traffic light_37
+  - first:
+      213: -4066019183928893624
+    second: traffic light_38
+  - first:
+      213: 1259184139458125432
+    second: traffic light_39
+  - first:
+      213: -537718780745866377
+    second: traffic light_40
+  - first:
+      213: -7026088117178785998
+    second: traffic light_41
+  - first:
+      213: -1859026548920217523
+    second: traffic light_42
+  - first:
+      213: -5088969774274593520
+    second: traffic light_43
+  - first:
+      213: -4961336766172050400
+    second: traffic light_44
+  - first:
+      213: -3429981261911559999
+    second: traffic light_45
+  - first:
+      213: 968829704432306994
+    second: traffic light_46
+  - first:
+      213: -7323963423254788136
+    second: traffic light_47
+  - first:
+      213: 3603637257775568592
+    second: traffic light_48
+  - first:
+      213: -4697201076778800834
+    second: traffic light_49
+  - first:
+      213: 4789309051934941693
+    second: traffic light_50
+  - first:
+      213: 2509060775013809377
+    second: traffic light_51
+  - first:
+      213: 9167679952308531203
+    second: traffic light_52
+  - first:
+      213: 4136591936511252947
+    second: traffic light_53
+  - first:
+      213: 8842541965019914825
+    second: traffic light_54
+  - first:
+      213: 3410069434763332266
+    second: traffic light_55
+  - first:
+      213: 1545795097710881726
+    second: traffic light_56
+  - first:
+      213: 2892135416424215811
+    second: traffic light_57
+  - first:
+      213: -5365829278936650994
+    second: traffic light_58
+  - first:
+      213: -2591595506590864085
+    second: traffic light_59
+  - first:
+      213: 7261808346300320281
+    second: traffic light_60
+  - first:
+      213: -6603924859816891239
+    second: traffic light_61
+  - first:
+      213: -6687555812218059491
+    second: traffic light_62
+  - first:
+      213: -8932016909855468418
+    second: traffic light_63
+  - first:
+      213: -1501292620189875447
+    second: traffic light_64
+  - first:
+      213: -1657177718573830933
+    second: traffic light_65
+  - first:
+      213: 4042410164449573219
+    second: traffic light_66
+  - first:
+      213: 269378785157848014
+    second: traffic light_67
+  - first:
+      213: -3424816223137378225
+    second: traffic light_68
+  - first:
+      213: -2256260277970088729
+    second: traffic light_69
+  - first:
+      213: -7208865933519248005
+    second: traffic light_70
+  - first:
+      213: -750947764639246409
+    second: traffic light_71
+  - first:
+      213: -3117459341748419014
+    second: traffic light_72
+  - first:
+      213: -292167933793829811
+    second: traffic light_73
+  - first:
+      213: 3236881438358472358
+    second: traffic light_74
+  - first:
+      213: 3419937903309597737
+    second: traffic light_75
+  - first:
+      213: -5297791825733538180
+    second: traffic light_76
+  - first:
+      213: -6884340830921858642
+    second: traffic light_77
+  - first:
+      213: -4776521357897611569
+    second: traffic light_78
+  - first:
+      213: 233545874150074518
+    second: traffic light_79
+  - first:
+      213: 8810286891627889592
+    second: traffic light_80
+  - first:
+      213: 9126161696322061141
+    second: traffic light_81
+  - first:
+      213: 2868196106755039695
+    second: traffic light_82
+  - first:
+      213: -1541524224065145208
+    second: traffic light_83
+  - first:
+      213: -6637207386946877343
+    second: traffic light_84
+  - first:
+      213: 5725191960127735362
+    second: traffic light_85
+  - first:
+      213: -6297332983946008073
+    second: traffic light_86
+  - first:
+      213: 652176522083094235
+    second: traffic light_87
+  - first:
+      213: -5437254284207255272
+    second: traffic light_88
+  - first:
+      213: 9053576852375103813
+    second: traffic light_89
+  - first:
+      213: 8419961519034528542
+    second: traffic light_90
+  - first:
+      213: -2082430450392165475
+    second: traffic light_91
+  - first:
+      213: 8383866517032132593
+    second: traffic light_92
+  - first:
+      213: 7543973619847492065
+    second: traffic light_93
+  - first:
+      213: -997423846684916349
+    second: traffic light_94
+  - first:
+      213: -3742993756436935367
+    second: traffic light_95
+  - first:
+      213: -2316504611551961015
+    second: traffic light_96
+  - first:
+      213: -3075201890101172242
+    second: traffic light_97
+  - first:
+      213: 6363130903381331010
+    second: traffic light_98
+  - first:
+      213: -5243781587287844676
+    second: traffic light_99
+  - first:
+      213: -8252563466312509979
+    second: traffic light_100
+  - first:
+      213: -2670888587067592683
+    second: traffic light_101
+  - first:
+      213: 4917462600655608018
+    second: traffic light_102
+  - first:
+      213: 1169362964003831408
+    second: traffic light_103
+  - first:
+      213: -6462983171007426384
+    second: traffic light_104
+  - first:
+      213: -3111306430078234514
+    second: traffic light_105
+  - first:
+      213: 873817563688316757
+    second: traffic light_106
+  - first:
+      213: -7750066729198023179
+    second: traffic light_107
+  - first:
+      213: 2099453983375032567
+    second: traffic light_108
+  - first:
+      213: 3009013307987217898
+    second: traffic light_109
+  - first:
+      213: -9113248918723817423
+    second: traffic light_110
+  - first:
+      213: 6378528054791920892
+    second: traffic light_111
+  - first:
+      213: 4494822035384307730
+    second: traffic light_112
+  - first:
+      213: -1768456666435716035
+    second: traffic light_113
+  - first:
+      213: -1198390706507614048
+    second: traffic light_114
+  - first:
+      213: 445959679391828496
+    second: traffic light_115
+  - first:
+      213: -6261063604142355903
+    second: traffic light_116
+  - first:
+      213: -2937580913570564489
+    second: traffic light_117
+  - first:
+      213: 4168091841799036937
+    second: traffic light_118
+  - first:
+      213: 681293037001495695
+    second: traffic light_119
+  - first:
+      213: -7115334587790980399
+    second: traffic light_120
+  - first:
+      213: -8531245639863629350
+    second: traffic light_121
+  - first:
+      213: -3579588094321718665
+    second: traffic light_122
+  - first:
+      213: 7582351785707919734
+    second: traffic light_123
+  - first:
+      213: -2103507415146262465
+    second: traffic light_124
+  - first:
+      213: 2917265775845162434
+    second: traffic light_125
+  - first:
+      213: -3207978283745990638
+    second: traffic light_126
+  - first:
+      213: 9017756763275200248
+    second: traffic light_127
+  - first:
+      213: 7234565414880134112
+    second: traffic light_128
+  - first:
+      213: 3355955214741168485
+    second: traffic light_129
+  - first:
+      213: -6275991135017535780
+    second: traffic light_130
+  - first:
+      213: -5965299848003557845
+    second: traffic light_131
+  - first:
+      213: -818954555853735535
+    second: traffic light_132
+  - first:
+      213: -1496382653627694746
+    second: traffic light_133
+  - first:
+      213: -4592032217033268798
+    second: traffic light_134
+  - first:
+      213: -8340002714055273378
+    second: traffic light_135
+  - first:
+      213: -6771315921714216945
+    second: traffic light_136
+  - first:
+      213: -735629818589131079
+    second: traffic light_137
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: traffic light_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2248
+        width: 244
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad51b01f551003a60800000000000000
+      internalID: 7651617235530356186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_1
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 2366
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f6a500630ba0210800000000000000
+      internalID: 1300045188430458720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2391
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa6f046b17785b60800000000000000
+      internalID: 7735063319535381243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_3
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 97
+        width: 1175
+        height: 2394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2240efea021f2a0800000000000000
+      internalID: -6705542434219875588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_4
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 2248
+        width: 244
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a959daf317ac1f0800000000000000
+      internalID: -1023881446964225484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_5
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 2366
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ccb46e3c74456b0800000000000000
+      internalID: -5308539154055050125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_6
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 2391
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7744479802d854240800000000000000
+      internalID: 4775378150780847223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_7
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 2398
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4127513f9f74ba0800000000000000
+      internalID: -6104635947445250855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_8
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6929745a36a163780800000000000000
+      internalID: -8703740214569889130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_9
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2346
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61ce700b9cb33050800000000000000
+      internalID: 5779170120760738157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_10
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 2308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591a12b69f25609c0800000000000000
+      internalID: -3961387591028072043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_11
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 2346
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03140c60d4243b380800000000000000
+      internalID: -8956742335316606672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_12
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2248
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5208133fe70dd00800000000000000
+      internalID: 995435100621514196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_13
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 2278
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a390659bc8c1ef0800000000000000
+      internalID: -136079161087673801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_14
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 2248
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f6aedb02ca0c8f0800000000000000
+      internalID: -522228300149788845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_15
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 2278
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e5a7bda0aaada60800000000000000
+      internalID: 7699653476551908902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_16
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2162
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ba3234e5a254890800000000000000
+      internalID: -7474521422209766593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_17
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1919
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584bcc648fb0a22d0800000000000000
+      internalID: -3302814215755221883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_18
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 2162
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5311cdb640299c6a0800000000000000
+      internalID: -6428446445407563467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_19
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1919
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fac832f3d4b06550800000000000000
+      internalID: 6152115913383004912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_20
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 2086
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc22c841dd34cd00800000000000000
+      internalID: 991985787006495955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_21
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 2111
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77aee4999cae156a0800000000000000
+      internalID: -6462125838718539145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_22
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 2086
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b21e595dd069cd0800000000000000
+      internalID: -2551836927865050301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_23
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 2111
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461cee60058c3ef90800000000000000
+      internalID: -6925471555926441628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_24
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2028
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff917d33efdee70d0800000000000000
+      internalID: -3423036990707787265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_25
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2066
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57f9985ef0995120800000000000000
+      internalID: 2403111298261448540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_26
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 2028
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89730aa185adae7a0800000000000000
+      internalID: -6347020652886607976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_27
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 2066
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033b97cabd02e4fb0800000000000000
+      internalID: -4661752436418301136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_28
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1968
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67620b6971b77daa0800000000000000
+      internalID: -6136300626026420618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_29
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1999
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a2a3c26f0862cc0800000000000000
+      internalID: -3736157046064928136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_30
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1968
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d8fb882eb0db6e0800000000000000
+      internalID: -1820285606803043068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_31
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 1999
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3da291028f77390800000000000000
+      internalID: -7820509411160697929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_32
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1969
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd08fdeab623d6d10800000000000000
+      internalID: 2120406437638144220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_33
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1646
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc88184aa248a04a0800000000000000
+      internalID: -6626338583038818099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_34
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1765
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bba95642e3a5c30800000000000000
+      internalID: 4348856716224019294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_35
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1790
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8dbb1bc9f61bda0800000000000000
+      internalID: -5930836515482773291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_36
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1646
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac744af3cae06f270800000000000000
+      internalID: 8283824697559500746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_37
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 1765
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169e26f014418fb40800000000000000
+      internalID: 5474147616732408161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_38
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 1790
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f9efb48199297c0800000000000000
+      internalID: -4066019183928893624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_39
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 1798
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e153bad45897110800000000000000
+      internalID: 1259184139458125432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_40
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1707
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773269c2e93a988f0800000000000000
+      internalID: -537718780745866377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_41
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1745
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f17fe45125e7e90800000000000000
+      internalID: -7026088117178785998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_42
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 1707
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40179b04396336e0800000000000000
+      internalID: -1859026548920217523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_43
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1745
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01db9abe3f85069b0800000000000000
+      internalID: -5088969774274593520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_44
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1647
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cca395f7ac52bb0800000000000000
+      internalID: -4961336766172050400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_45
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1677
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0f38117324660d0800000000000000
+      internalID: -3429981261911559999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_46
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1647
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bc88cab79f17d00800000000000000
+      internalID: 968829704432306994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_47
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 1677
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7c1f0121e0c5a90800000000000000
+      internalID: -7323963423254788136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_48
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1561
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d653193ef0b20230800000000000000
+      internalID: 3603637257775568592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_49
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1318
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39640ce18030deb0800000000000000
+      internalID: -4697201076778800834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_50
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 1561
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df12528353b077240800000000000000
+      internalID: 4789309051934941693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_51
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1318
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec70963b79f1d220800000000000000
+      internalID: 2509060775013809377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_52
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1485
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300f1db18542a3f70800000000000000
+      internalID: 9167679952308531203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_53
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1510
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d99f7c1370286930800000000000000
+      internalID: 4136591936511252947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_54
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 1485
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9422f70411507ba70800000000000000
+      internalID: 8842541965019914825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_55
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1510
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa4c766510035f20800000000000000
+      internalID: 3410069434763332266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_56
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1427
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbe89e8374c37510800000000000000
+      internalID: 1545795097710881726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_57
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1465
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305ba4a86dde22820800000000000000
+      internalID: 2892135416424215811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_58
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1427
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b279f33beb885b0800000000000000
+      internalID: -5365829278936650994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_59
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1465
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d272c1e9dc80cd0800000000000000
+      internalID: -2591595506590864085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_60
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1367
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a823c573027c460800000000000000
+      internalID: 7261808346300320281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_61
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1398
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c2e3f34552a54a0800000000000000
+      internalID: -6603924859816891239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_62
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1367
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15c425cb670133a0800000000000000
+      internalID: -6687555812218059491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_63
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 1398
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e745840c1f91b0480800000000000000
+      internalID: -8932016909855468418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_64
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1368
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903caade0565a2be0800000000000000
+      internalID: -1501292620189875447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_65
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1046
+        width: 244
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bece6b225a58009e0800000000000000
+      internalID: -1657177718573830933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_66
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1164
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369f17080a6891830800000000000000
+      internalID: 4042410164449573219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_67
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1189
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb1c5fe3960db300800000000000000
+      internalID: 269378785157848014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_68
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1046
+        width: 244
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40d6ee5acb9870d0800000000000000
+      internalID: -3424816223137378225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_69
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1164
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecc4ca3b3720b0e0800000000000000
+      internalID: -2256260277970088729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_70
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 1189
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75ab2fa0a6f4fb90800000000000000
+      internalID: -7208865933519248005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_71
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 1196
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7ddcb9cf81495f0800000000000000
+      internalID: -750947764639246409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_72
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1106
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36cc55ee3f8cb4d0800000000000000
+      internalID: -3117459341748419014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_73
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1144
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c757befc202fbf0800000000000000
+      internalID: -292167933793829811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_74
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 1106
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a68969b486bbec20800000000000000
+      internalID: 3236881438358472358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_75
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1144
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ca9a8476f067f20800000000000000
+      internalID: 3419937903309597737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_76
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1046
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e2f2547667a76b0800000000000000
+      internalID: -5297791825733538180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_77
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1076
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea16f243d78e570a0800000000000000
+      internalID: -6884340830921858642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_78
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1046
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc64270d12366bdb0800000000000000
+      internalID: -4776521357897611569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_79
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 1076
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69829733cb8bd3300800000000000000
+      internalID: 233545874150074518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_80
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 960
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3c2c0cf3d644a70800000000000000
+      internalID: 8810286891627889592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_81
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 717
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5538d08d5b3a6ae70800000000000000
+      internalID: 9126161696322061141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_82
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 960
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1ea49a921edc720800000000000000
+      internalID: 2868196106755039695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_83
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 717
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886ffe3b2e76b9ae0800000000000000
+      internalID: -1541524224065145208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_84
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 884
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168ce680c07e3e3a0800000000000000
+      internalID: -6637207386946877343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_85
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 909
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246065e11c7f37f40800000000000000
+      internalID: 5725191960127735362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_86
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 884
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f92c8b04016b98a0800000000000000
+      internalID: -6297332983946008073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_87
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 909
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdecc99671ffc0900800000000000000
+      internalID: 652176522083094235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_88
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 826
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8111b5c490efa84b0800000000000000
+      internalID: -5437254284207255272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_89
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 864
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5496488ed24c4ad70800000000000000
+      internalID: 9053576852375103813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_90
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 826
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13f2840466b9d470800000000000000
+      internalID: 8419961519034528542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_91
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 864
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d931beed988b913e0800000000000000
+      internalID: -2082430450392165475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_92
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 766
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffddf77d2a795470800000000000000
+      internalID: 8383866517032132593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_93
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 797
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e17ded990491b860800000000000000
+      internalID: 7543973619847492065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_94
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 766
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38587d7cb407822f0800000000000000
+      internalID: -997423846684916349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_95
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 797
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d421f72073e0cc0800000000000000
+      internalID: -3742993756436935367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_96
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 767
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94024e3445f1adfd0800000000000000
+      internalID: -2316504611551961015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_97
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 444
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7e8ef8c20b255d0800000000000000
+      internalID: -3075201890101172242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_98
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 563
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cca53e7d16e4850800000000000000
+      internalID: 6363130903381331010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_99
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 588
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb859f9dd685a37b0800000000000000
+      internalID: -5243781587287844676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_100
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 444
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e593185041097d80800000000000000
+      internalID: -8252563466312509979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_101
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 563
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510f0352bf81fead0800000000000000
+      internalID: -2670888587067592683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_102
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 588
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d898547e265e3440800000000000000
+      internalID: 4917462600655608018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_103
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 596
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e32f29b696a3010800000000000000
+      internalID: 1169362964003831408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_104
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 505
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b056ce5c0fde46a0800000000000000
+      internalID: -6462983171007426384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_105
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 543
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e605cc7494b62d4d0800000000000000
+      internalID: -3111306430078234514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_106
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 505
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fa32ac17c602c00800000000000000
+      internalID: 873817563688316757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_107
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 543
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd04941f5b327490800000000000000
+      internalID: -7750066729198023179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_108
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 445
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f009554642c22d10800000000000000
+      internalID: 2099453983375032567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_109
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 475
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed400349a922c920800000000000000
+      internalID: 3009013307987217898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_110
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 445
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13011c9746c378180800000000000000
+      internalID: -9113248918723817423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_111
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 475
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc5cbf8875158850800000000000000
+      internalID: 6378528054791920892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_112
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 359
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2101eab93d0d06e30800000000000000
+      internalID: 4494822035384307730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_113
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 116
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c7d64180e2577e0800000000000000
+      internalID: -1768456666435716035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_114
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 359
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8fb7470067e5fe0800000000000000
+      internalID: -1198390706507614048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_115
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 116
+        width: 245
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a0c4237fd503600800000000000000
+      internalID: 445959679391828496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_116
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 283
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ac7f613db3c19a0800000000000000
+      internalID: -6261063604142355903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_117
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 308
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776b8ab19bd9b37d0800000000000000
+      internalID: -2937580913570564489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_118
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 283
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900a2a5527908d930800000000000000
+      internalID: 4168091841799036937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_119
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 308
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84db625860747900800000000000000
+      internalID: 681293037001495695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_120
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 225
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da0bac14e0414d90800000000000000
+      internalID: -7115334587790980399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_121
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 263
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad904508a4dea9980800000000000000
+      internalID: -8531245639863629350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_122
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 225
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a8cbbf79fb25ec0800000000000000
+      internalID: -3579588094321718665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_123
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 263
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6795b2da6cce93960800000000000000
+      internalID: 7582351785707919734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_124
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 165
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f309ec99627dec2e0800000000000000
+      internalID: -2103507415146262465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_125
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 196
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdb7ac44c53c7820800000000000000
+      internalID: 2917265775845162434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_126
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 165
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218272e5fb8fa73d0800000000000000
+      internalID: -3207978283745990638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_127
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 196
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f605e18ff1852d70800000000000000
+      internalID: 9017756763275200248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_128
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 166
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3c14a1ae6566460800000000000000
+      internalID: 7234565414880134112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_129
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56164c8bc7fb29e20800000000000000
+      internalID: 3355955214741168485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_130
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd677c7705337e8a0800000000000000
+      internalID: -6275991135017535780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_131
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 0
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b266e0dc46ff63da0800000000000000
+      internalID: -5965299848003557845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_132
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1997623ab2d72a4f0800000000000000
+      internalID: -818954555853735535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_133
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 0
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661077a97e7cb3be0800000000000000
+      internalID: -1496382653627694746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_134
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1259a3703d540c0800000000000000
+      internalID: -4592032217033268798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_135
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 0
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5411f208bb524c80800000000000000
+      internalID: -8340002714055273378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_136
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0007409b047702a0800000000000000
+      internalID: -6771315921714216945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: traffic light_137
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 0
+        width: 88
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be4fc8d3948ac5f0800000000000000
+      internalID: -735629818589131079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      traffic light_0: 7651617235530356186
+      traffic light_1: 1300045188430458720
+      traffic light_10: -3961387591028072043
+      traffic light_100: -8252563466312509979
+      traffic light_101: -2670888587067592683
+      traffic light_102: 4917462600655608018
+      traffic light_103: 1169362964003831408
+      traffic light_104: -6462983171007426384
+      traffic light_105: -3111306430078234514
+      traffic light_106: 873817563688316757
+      traffic light_107: -7750066729198023179
+      traffic light_108: 2099453983375032567
+      traffic light_109: 3009013307987217898
+      traffic light_11: -8956742335316606672
+      traffic light_110: -9113248918723817423
+      traffic light_111: 6378528054791920892
+      traffic light_112: 4494822035384307730
+      traffic light_113: -1768456666435716035
+      traffic light_114: -1198390706507614048
+      traffic light_115: 445959679391828496
+      traffic light_116: -6261063604142355903
+      traffic light_117: -2937580913570564489
+      traffic light_118: 4168091841799036937
+      traffic light_119: 681293037001495695
+      traffic light_12: 995435100621514196
+      traffic light_120: -7115334587790980399
+      traffic light_121: -8531245639863629350
+      traffic light_122: -3579588094321718665
+      traffic light_123: 7582351785707919734
+      traffic light_124: -2103507415146262465
+      traffic light_125: 2917265775845162434
+      traffic light_126: -3207978283745990638
+      traffic light_127: 9017756763275200248
+      traffic light_128: 7234565414880134112
+      traffic light_129: 3355955214741168485
+      traffic light_13: -136079161087673801
+      traffic light_130: -6275991135017535780
+      traffic light_131: -5965299848003557845
+      traffic light_132: -818954555853735535
+      traffic light_133: -1496382653627694746
+      traffic light_134: -4592032217033268798
+      traffic light_135: -8340002714055273378
+      traffic light_136: -6771315921714216945
+      traffic light_137: -735629818589131079
+      traffic light_14: -522228300149788845
+      traffic light_15: 7699653476551908902
+      traffic light_16: -7474521422209766593
+      traffic light_17: -3302814215755221883
+      traffic light_18: -6428446445407563467
+      traffic light_19: 6152115913383004912
+      traffic light_2: 7735063319535381243
+      traffic light_20: 991985787006495955
+      traffic light_21: -6462125838718539145
+      traffic light_22: -2551836927865050301
+      traffic light_23: -6925471555926441628
+      traffic light_24: -3423036990707787265
+      traffic light_25: 2403111298261448540
+      traffic light_26: -6347020652886607976
+      traffic light_27: -4661752436418301136
+      traffic light_28: -6136300626026420618
+      traffic light_29: -3736157046064928136
+      traffic light_3: -6705542434219875588
+      traffic light_30: -1820285606803043068
+      traffic light_31: -7820509411160697929
+      traffic light_32: 2120406437638144220
+      traffic light_33: -6626338583038818099
+      traffic light_34: 4348856716224019294
+      traffic light_35: -5930836515482773291
+      traffic light_36: 8283824697559500746
+      traffic light_37: 5474147616732408161
+      traffic light_38: -4066019183928893624
+      traffic light_39: 1259184139458125432
+      traffic light_4: -1023881446964225484
+      traffic light_40: -537718780745866377
+      traffic light_41: -7026088117178785998
+      traffic light_42: -1859026548920217523
+      traffic light_43: -5088969774274593520
+      traffic light_44: -4961336766172050400
+      traffic light_45: -3429981261911559999
+      traffic light_46: 968829704432306994
+      traffic light_47: -7323963423254788136
+      traffic light_48: 3603637257775568592
+      traffic light_49: -4697201076778800834
+      traffic light_5: -5308539154055050125
+      traffic light_50: 4789309051934941693
+      traffic light_51: 2509060775013809377
+      traffic light_52: 9167679952308531203
+      traffic light_53: 4136591936511252947
+      traffic light_54: 8842541965019914825
+      traffic light_55: 3410069434763332266
+      traffic light_56: 1545795097710881726
+      traffic light_57: 2892135416424215811
+      traffic light_58: -5365829278936650994
+      traffic light_59: -2591595506590864085
+      traffic light_6: 4775378150780847223
+      traffic light_60: 7261808346300320281
+      traffic light_61: -6603924859816891239
+      traffic light_62: -6687555812218059491
+      traffic light_63: -8932016909855468418
+      traffic light_64: -1501292620189875447
+      traffic light_65: -1657177718573830933
+      traffic light_66: 4042410164449573219
+      traffic light_67: 269378785157848014
+      traffic light_68: -3424816223137378225
+      traffic light_69: -2256260277970088729
+      traffic light_7: -6104635947445250855
+      traffic light_70: -7208865933519248005
+      traffic light_71: -750947764639246409
+      traffic light_72: -3117459341748419014
+      traffic light_73: -292167933793829811
+      traffic light_74: 3236881438358472358
+      traffic light_75: 3419937903309597737
+      traffic light_76: -5297791825733538180
+      traffic light_77: -6884340830921858642
+      traffic light_78: -4776521357897611569
+      traffic light_79: 233545874150074518
+      traffic light_8: -8703740214569889130
+      traffic light_80: 8810286891627889592
+      traffic light_81: 9126161696322061141
+      traffic light_82: 2868196106755039695
+      traffic light_83: -1541524224065145208
+      traffic light_84: -6637207386946877343
+      traffic light_85: 5725191960127735362
+      traffic light_86: -6297332983946008073
+      traffic light_87: 652176522083094235
+      traffic light_88: -5437254284207255272
+      traffic light_89: 9053576852375103813
+      traffic light_9: 5779170120760738157
+      traffic light_90: 8419961519034528542
+      traffic light_91: -2082430450392165475
+      traffic light_92: 8383866517032132593
+      traffic light_93: 7543973619847492065
+      traffic light_94: -997423846684916349
+      traffic light_95: -3742993756436935367
+      traffic light_96: -2316504611551961015
+      traffic light_97: -3075201890101172242
+      traffic light_98: 6363130903381331010
+      traffic light_99: -5243781587287844676
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
